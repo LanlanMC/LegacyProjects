@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller / build artifacts
+dist/
+build/
+*.spec
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Privacy / local data
+StuPicker/assets/anNvbg/
